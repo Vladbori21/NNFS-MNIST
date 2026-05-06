@@ -24,4 +24,4 @@ pip install numpy pygame opencv-python tensorflow
 4. Press **C** to clear the screen.
 
 ---
-*Developed as a fundamental Deep Learning project at BSU FPMI.*
+*Developed as a fundamental Deep Learning project at BSU FAMCS.*
